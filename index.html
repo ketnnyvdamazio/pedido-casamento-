@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedido Especial 💍</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffe6e6, #ffb3c6);
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 420px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #c9184a;
+    }
+
+    p {
+      color: #555;
+      font-size: 16px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #sim {
+      background-color: #38b000;
+      color: white;
+    }
+
+    #nao {
+      background-color: #adb5bd;
+      color: white;
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="pedido">
+    <h1>💍 Meu amor, quer se casar comigo? 💍</h1>
+
+    <p>
+      Desde que você entrou na minha vida, eu entendi<br>
+      que amor é escolha, cuidado e parceria ❤️
+    </p>
+
+    <div class="buttons">
+      <button id="sim" onclick="aceitou()">SIM 💖</button>
+      <button id="nao" disabled>NÃO</button>
+    </div>
+  </div>
+
+  <script>
+    function aceitou() {
+      document.getElementById("pedido").innerHTML = `
+        <h1>💖 Eu escolho você 💖</h1>
+        <p>
+          Eu te escolho todos os dias.<br><br>
+          Escolho caminhar ao seu lado,<br>
+          dividir a vida, os sonhos e os desafios.<br><br>
+          Prometo te amar, te respeitar<br>
+          e ser sua companheira para sempre.<br><br>
+          💍❤️
+        </p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
